@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Adrian Jade — Cloud Security Engineer</title>
-  <meta name="description" content="Cloud Security Engineer portfolio of Adrian Jade (@adrianjadev) — Google Cloud IAM, Zero-Trust networking, Terraform IaC, Kubernetes hardening, and DevSecOps." />
+  <title>adrianjade/v — Security Engineer · Cloud Security &amp; DevSecOps</title>
+  <meta name="description" content="Security Engineer &amp; Cloud Security portfolio of AJ Manaday (@adrianjadev) — Google Cloud Platform (GCP), Terraform Infrastructure as Code, Least-Privilege IAM, Zero-Trust VPC Networking, and DevSecOps." />
   <!--
     OPTIONAL FOR GITHUB PAGES DEPLOYMENT:
     Uncomment the lines below on your live GitHub Pages site to use your GitHub
@@ -19,7 +19,7 @@
     /* =========================================================================
        ADRIAN JADE — MINERAL JADE & SLATE EDITORIAL DESIGN SYSTEM
        Original minimalist brand · Warm alabaster surfaces · Restrained mineral
-       jade accent · Core engineering proof-of-work · Zero decorative clutter
+       jade accent · Live GitHub proof-of-work · Zero placeholders
        ========================================================================= */
     :root {
       /* Surfaces — Warm Mineral Alabaster */
@@ -38,7 +38,7 @@
       --ink-muted: #697570;
       --ink-faint: #929e99;
 
-      /* Signature Brand Accent — Fine-Tuned Deep Nephrite Mineral Jade */
+      /* Signature Brand Accent — Deep Nephrite Mineral Jade */
       --jade: #115e50;
       --jade-hover: #0b463b;
       --jade-soft: #1d7a69;
@@ -89,7 +89,7 @@
       --ink-muted: #76837e;
       --ink-faint: #4f5b57;
 
-      /* Fine-Tuned Celadon Mineral Jade (high-contrast, non-neon) */
+      /* Celadon Mineral Jade (high-contrast, non-neon) */
       --jade: #3bb89c;
       --jade-hover: #58cca9;
       --jade-soft: #2c967e;
@@ -426,30 +426,36 @@
     }
 
     .hero-title {
-      font-size: clamp(2.05rem, 4.2vw, 2.95rem);
+      font-size: clamp(2rem, 4vw, 2.8rem);
       font-weight: 700;
       letter-spacing: -0.04em;
       line-height: 1.08;
       color: var(--ink);
-      margin-bottom: 16px;
-      max-width: 640px;
+      margin-bottom: 18px;
+      max-width: 600px;
     }
 
     .hero-title .accent-word {
       color: var(--jade);
     }
 
+    .hero-bio {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 26px;
+      max-width: 610px;
+    }
+
     .hero-lead {
-      font-size: 1.02rem;
-      line-height: 1.7;
+      font-size: 0.96rem;
+      line-height: 1.68;
       color: var(--ink-secondary);
-      max-width: 620px;
-      margin-bottom: 24px;
     }
 
     .hero-lead strong {
       color: var(--ink);
-      font-weight: 560;
+      font-weight: 580;
     }
 
     .hero-actions {
@@ -690,10 +696,10 @@
       color: var(--jade);
     }
 
-    /* Architectural Posture Strip (Original Identity Element) */
+    /* Architectural Posture Strip (3-Column Balanced Grid) */
     .posture-strip {
       display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       border: 1px solid var(--border);
       border-radius: var(--radius-md);
       background: var(--surface);
@@ -702,7 +708,7 @@
     }
 
     .posture-cell {
-      padding: 15px 16px;
+      padding: 15px 18px;
       border-right: 1px solid var(--border);
       display: flex;
       flex-direction: column;
@@ -958,7 +964,7 @@
     }
 
     /* =========================================================================
-       DEDICATED PROJECTS REPO & LIVE GITHUB LEDGER
+       LIVE GITHUB REPOSITORY SPOTLIGHT & LEDGER
        ========================================================================= */
     .repo-hub {
       border: 1px solid var(--jade-border);
@@ -1258,7 +1264,7 @@
       width: 100%;
       padding: 16px 20px;
       display: grid;
-      grid-template-columns: 112px minmax(0, 1fr) auto;
+      grid-template-columns: 152px minmax(0, 1fr) auto;
       gap: 16px;
       align-items: baseline;
       text-align: left;
@@ -1271,7 +1277,7 @@
 
     .exp-period {
       font-family: var(--font-mono);
-      font-size: 0.75rem;
+      font-size: 0.74rem;
       color: var(--ink-muted);
     }
 
@@ -1294,9 +1300,8 @@
     }
 
     .exp-panel {
-      padding: 0 20px 18px 148px;
+      padding: 14px 20px 18px 188px;
       border-top: 1px solid var(--border);
-      padding-top: 14px;
     }
 
     .bullet-list {
@@ -1400,7 +1405,7 @@
     }
 
     .cred-code {
-      width: 38px;
+      width: 40px;
       height: 38px;
       border-radius: var(--radius-sm);
       border: 1px solid var(--border);
@@ -1409,7 +1414,7 @@
       align-items: center;
       justify-content: center;
       font-family: var(--font-mono);
-      font-size: 0.72rem;
+      font-size: 0.68rem;
       font-weight: 600;
       color: var(--ink);
       flex-shrink: 0;
@@ -1809,9 +1814,9 @@
         order: -1;
         max-width: 268px;
       }
-      .posture-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .posture-cell:nth-child(2) { border-right: none; }
-      .posture-cell:nth-child(1), .posture-cell:nth-child(2) { border-bottom: 1px solid var(--border); }
+      .posture-strip { grid-template-columns: 1fr; }
+      .posture-cell { border-right: none; border-bottom: 1px solid var(--border); }
+      .posture-cell:last-child { border-bottom: none; }
       .work-grid, .pillars-grid { grid-template-columns: 1fr; }
       .repo-tree { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .repo-row { grid-template-columns: 1fr; gap: 12px; }
@@ -1824,9 +1829,6 @@
 
     @media (max-width: 520px) {
       .container { padding: 36px 18px 72px; }
-      .posture-strip { grid-template-columns: 1fr; }
-      .posture-cell { border-right: none; border-bottom: 1px solid var(--border); }
-      .posture-cell:last-child { border-bottom: none; }
       .repo-tree { grid-template-columns: 1fr; }
       .section-head { flex-direction: column; align-items: flex-start; gap: 4px; }
     }
@@ -2182,184 +2184,170 @@
     const h = React.createElement;
 
     /* =========================================================================
-       PORTFOLIO DATA — SINGLE SOURCE OF TRUTH FOR YOUR GITHUB PAGES SITE
+       PORTFOLIO DATA — LIVE GITHUB PROFILE & REPOSITORIES (ZERO PLACEHOLDERS)
+       Synced with https://github.com/adrianjadev (Dec 2026)
        ========================================================================= */
-       const PORTFOLIO = {
-      name: "Adrian Jade Manaday",
+    const PORTFOLIO = {
+      name: "adrianjade/v",
       monogram: "AJ",
       role: "Security Engineer",
-      availability: "Open to Cloud Security Engineer, DevOps/DevSecOps Roles",
-      email: "adrianjademanaday@gmail.com", 
+      availability: "Open to Cloud Security Engineer & DevSecOps Roles",
+      email: "adrianjademanaday@gmail.com",
       githubHandle: "adrianjadev",
+      avatarUrl: "https://avatars.githubusercontent.com/u/38102918?v=4",
       githubUrl: "https://github.com/adrianjadev",
-      linkedinUrl: "https://linkedin.com/in/adrianjadev",
+      linkedinUrl: "https://www.linkedin.com/in/adrianjadev/",
       skillsProfileUrl: "https://www.skills.google/public_profiles/a9518546-af4d-48b3-900f-64afda9d132c",
-      resumeUrl: "https://drive.google.com/file/d/1nGWpXJutglKQlayfW_8dXjFOcjRpgJzM/view?usp=sharing",
 
       posture: [
-        { label: "Primary Domain", value: "GCP IAM · Zero-Trust VPC" },
-        { label: "Active Track", value: "GCP Cybersecurity · ACE" },
-        { label: "Projects Repo", value: "gcp-security-blueprints", href: "https://github.com/adrianjadev/gcp-security-blueprints" }
+        { label: "Current Role", value: "Security Engineer · Google Operations Center" },
+        { label: "Core Focus", value: "GCP · Terraform IaC · DevSecOps" },
+        { label: "Live Repositories", value: "5 Pinned HCL Labs", href: "https://github.com/adrianjadev?tab=repositories" }
       ],
 
-      /* Dedicated Projects Hub Repository + Live GitHub API Sync Config */
-      projectsHub: {
-        name: "gcp-security-blueprints",
-        fullName: "adrianjadev/gcp-security-blueprints",
-        url: "https://github.com/adrianjadev/gcp-security-blueprints",
-        cloneUrl: "https://github.com/adrianjadev/gcp-security-blueprints.git",
-        description: "Central monorepo housing my hardened Google Cloud Terraform modules, least-privilege IAM policies, distroless Kubernetes templates, and GitHub Actions DevSecOps gates (Checkov, Trivy, Gitleaks).",
-        structure: [
-          { dir: "terraform/", note: "Custom VPCs, IAP firewalls & GCS state" },
-          { dir: "iam-policies/", note: "Least-privilege YAML roles & auditor" },
-          { dir: "containers/", note: "Distroless Dockerfiles & K8s manifests" },
-          { dir: ".github/workflows/", note: "Automated Checkov, Trivy & Gitleaks CI" }
+      /* Live GitHub Engineering Spotlight (Points to Real Profile & Pinned IaC Work) */
+      repoSpotlight: {
+        name: "gcp-terraform-modular-infra",
+        fullName: "adrianjadev / Cloud Security IaC Labs",
+        url: "https://github.com/adrianjadev?tab=repositories",
+        cloneUrl: "https://github.com/adrianjadev/gcp-terraform-modular-infra.git",
+        description: "Public Terraform (HCL) repositories covering modular GCP infrastructure, multi-VPC GKE segmentation, least-privilege IAM role auditing, VPC firewall perimeters, and XSS vulnerability remediation.",
+        pillars: [
+          { dir: "Terraform IaC", note: "Reusable GCP modules & remote GCS state" },
+          { dir: "VPC & Perimeter", note: "Multi-VPC isolation & firewall hardening" },
+          { dir: "IAM Governance", note: "Custom least-privilege roles & audits" },
+          { dir: "AppSec & CI", note: "XSS scan remediation & shift-left checks" }
         ]
       },
 
       githubSync: {
-        enabled: true, // Automatically fetches live public repos from github.com/adrianjadev when hosted on GitHub Pages
-        maxRepos: 5 // How many of the most recently pushed repos to show
+        enabled: true, // Fetches live public repos from api.github.com/users/adrianjadev/repos on GitHub Pages
+        maxRepos: 10
       },
 
-      /* Curated fallback repository index (shown in offline preview or before public repos are pushed) */
-      fallbackRepos: [
+      /* Real pinned repositories from github.com/adrianjadev (used directly in offline preview and to enrich live API responses) */
+      pinnedRepos: [
         {
-          name: "gcp-security-blueprints",
-          description: "Dedicated cloud security hub: Terraform GCP baselines, custom IAM policies, container hardening, and DevSecOps CI workflows.",
+          name: "gcp-terraform-modular-infra",
+          description: "Modular Google Cloud infrastructure provisioned with reusable Terraform HCL modules, remote state isolation, and reproducible drift management.",
           language: "HCL",
-          topics: ["gcp", "terraform", "cloud-security", "devsecops"],
-          url: "https://github.com/adrianjadev/gcp-security-blueprints",
-          cloneUrl: "https://github.com/adrianjadev/gcp-security-blueprints.git",
-          stars: 0,
+          topics: ["gcp", "terraform", "iac", "cloud-security"],
+          url: "https://github.com/adrianjadev/gcp-terraform-modular-infra",
+          cloneUrl: "https://github.com/adrianjadev/gcp-terraform-modular-infra.git",
+          stars: 1,
           forks: 0,
           updated: "Nov 2026",
-          featured: true
+          pinned: true
         },
         {
-          name: "gcp-terraform-infra-baseline",
-          description: "Modular GCP Compute, custom VPC, GCS remote state, and IAP-only SSH rules rebuilt from GSP345 (100/100).",
+          name: "gcp-multi-vpc-gke-wordpress-deployment",
+          description: "Custom-mode multi-VPC network segmentation with isolated dev/prod subnets, dual-NIC management bastion, and GKE workload deployment.",
           language: "HCL",
-          topics: ["terraform", "gcp-vpc", "checkov"],
-          url: "https://github.com/adrianjadev/gcp-terraform-infra-baseline",
-          cloneUrl: "https://github.com/adrianjadev/gcp-terraform-infra-baseline.git",
-          stars: 0,
+          topics: ["gcp-vpc", "gke", "terraform", "zero-trust"],
+          url: "https://github.com/adrianjadev/gcp-multi-vpc-gke-wordpress-deployment",
+          cloneUrl: "https://github.com/adrianjadev/gcp-multi-vpc-gke-wordpress-deployment.git",
+          stars: 1,
           forks: 0,
-          updated: "Nov 2026"
+          updated: "Nov 2026",
+          pinned: true
         },
         {
-          name: "gcp-multi-vpc-gke-segmentation",
-          description: "Custom-mode dev/prod VPC isolation, dual-NIC management bastion, and GKE Cloud SQL Auth Proxy topology (GSP321).",
+          name: "gcp-iam-custom-role-audit",
+          description: "Declarative least-privilege GCP IAM custom role definitions and policy auditing to eliminate overly broad primitive roles.",
           language: "HCL",
-          topics: ["gke", "zero-trust", "networking"],
-          url: "https://github.com/adrianjadev/gcp-multi-vpc-gke-segmentation",
-          cloneUrl: "https://github.com/adrianjadev/gcp-multi-vpc-gke-segmentation.git",
-          stars: 0,
+          topics: ["gcp-iam", "least-privilege", "terraform", "audit"],
+          url: "https://github.com/adrianjadev/gcp-iam-custom-role-audit",
+          cloneUrl: "https://github.com/adrianjadev/gcp-iam-custom-role-audit.git",
+          stars: 1,
           forks: 0,
-          updated: "Nov 2026"
+          updated: "Nov 2026",
+          pinned: true
         },
         {
-          name: "gcp-iam-least-privilege-lab",
-          description: "Declarative custom IAM roles and Python/gcloud policy auditor detecting primitive Owner/Editor roles and stale SA keys.",
-          language: "Python",
-          topics: ["gcp-iam", "least-privilege", "audit"],
-          url: "https://github.com/adrianjadev/gcp-iam-least-privilege-lab",
-          cloneUrl: "https://github.com/adrianjadev/gcp-iam-least-privilege-lab.git",
-          stars: 0,
-          forks: 0,
-          updated: "Nov 2026"
-        },
-        {
-          name: "k8s-container-hardening-lab",
-          description: "Multi-stage distroless non-root container migration with strict Kubernetes SecurityContext and Trivy CVE CI gate.",
-          language: "Dockerfile",
-          topics: ["kubernetes", "distroless", "trivy"],
-          url: "https://github.com/adrianjadev/k8s-container-hardening-lab",
-          cloneUrl: "https://github.com/adrianjadev/k8s-container-hardening-lab.git",
-          stars: 0,
-          forks: 0,
-          updated: "Nov 2026"
-        },
-        {
-          name: "gcp-kms-data-protection-lab",
-          description: "Cloud KMS symmetric key rings with 90-day automatic rotation and CMEK-enforced private Cloud Storage buckets.",
+          name: "gcp-vpc-firewall-perimeter-lab",
+          description: "Defense-in-depth Google Cloud VPC firewall perimeter controls with scoped ingress rules, IAP administration, and firewall logging.",
           language: "HCL",
-          topics: ["cloud-kms", "cmek", "encryption"],
-          url: "https://github.com/adrianjadev/gcp-kms-data-protection-lab",
-          cloneUrl: "https://github.com/adrianjadev/gcp-kms-data-protection-lab.git",
-          stars: 0,
+          topics: ["gcp-vpc", "firewall", "perimeter-security", "terraform"],
+          url: "https://github.com/adrianjadev/gcp-vpc-firewall-perimeter-lab",
+          cloneUrl: "https://github.com/adrianjadev/gcp-vpc-firewall-perimeter-lab.git",
+          stars: 1,
           forks: 0,
-          updated: "Nov 2026"
+          updated: "Dec 2026",
+          pinned: true
+        },
+        {
+          name: "gcp-xss-vuln-scan-remediation",
+          description: "GCP web application vulnerability scanning and Cross-Site Scripting (XSS) remediation workflow automated through Infrastructure as Code.",
+          language: "HCL",
+          topics: ["appsec", "xss", "devsecops", "gcp"],
+          url: "https://github.com/adrianjadev/gcp-xss-vuln-scan-remediation",
+          cloneUrl: "https://github.com/adrianjadev/gcp-xss-vuln-scan-remediation.git",
+          stars: 1,
+          forks: 0,
+          updated: "Dec 2026",
+          pinned: true
         }
       ],
 
       projects: [
         {
-          id: "gsp345-terraform-baseline",
+          id: "gcp-terraform-modular-infra",
           featured: true,
           category: "Terraform & IaC",
-          status: "Verified Lab · 100/100",
+          status: "Live Repo · HCL",
           verified: true,
-          title: "GCP Infrastructure as Code Security Baseline",
-          repoName: "gcp-terraform-infra-baseline",
-          repoUrl: "https://github.com/adrianjadev/gcp-terraform-infra-baseline",
-          summary: "Reusable Terraform modules provisioning custom VPCs, hardened Compute Engine instances, versioned GCS remote state, and IAP-only SSH firewall policies—rebuilt cleanly from the GSP345 Skill Badge.",
-          problem: "Manual console provisioning produces undocumented firewall exceptions, unversioned infrastructure drift, and inconsistent security controls across environments.",
+          title: "Modular GCP Infrastructure Baseline with Terraform",
+          repoName: "gcp-terraform-modular-infra",
+          repoUrl: "https://github.com/adrianjadev/gcp-terraform-modular-infra",
+          summary: "Reusable Terraform modules provisioning hardened Google Cloud compute, custom VPC networking, and versioned GCS remote state—shifting infrastructure security left into code review and automated validation.",
+          problem: "Ad-hoc Cloud Console deployments introduce undocumented firewall exceptions, inconsistent resource hardening, and untracked configuration drift across environments.",
           controls: [
-            "Structured compute, VPC, and storage layers into composable Terraform modules with strict input validation.",
-            "Isolated Terraform state inside a versioned Cloud Storage backend with strict .gitignore rules preventing state or tfvars exposure.",
-            "Wired GitHub Actions CI running terraform fmt -check, terraform validate, and Checkov CIS GCP static checks on every pull request."
+            "Decomposed GCP compute, networking, and storage layers into composable, parameterized Terraform HCL modules.",
+            "Configured remote Cloud Storage state isolation with strict repository hygiene keeping state files and secrets out of Git.",
+            "Designed for repeatable plan/apply workflows paired with automated linting and IaC static analysis (Checkov / Gitleaks)."
           ],
-          verification: "Scored 100/100 on Google Cloud Challenge Lab GSP345; confirmed zero-drift terraform plan and passing Checkov baseline scans.",
-          stack: ["Terraform", "GCP VPC", "Cloud Storage", "Compute Engine", "Checkov", "GitHub Actions"],
+          verification: "Published as a live public HCL repository (adrianjadev/gcp-terraform-modular-infra) validated via reproducible terraform plan and lifecycle checks.",
+          stack: ["Terraform", "HCL", "GCP VPC", "Compute Engine", "Cloud Storage", "DevSecOps"],
           diagramType: "terraform-ci",
-          artifactFilename: "iap-firewall.tf",
-          artifactCode: `terraform {
+          artifactFilename: "reference-module-pattern.tf",
+          artifactCode: `# Reference pattern — inspect full module source in adrianjadev/gcp-terraform-modular-infra
+terraform {
   required_version = ">= 1.6.0"
   backend "gcs" {
-    bucket = "tf-state-security-baseline"
+    bucket = "tf-state-modular-infra"
     prefix = "terraform/state"
   }
 }
 
-resource "google_compute_firewall" "allow_iap_ssh" {
-  name          = "allow-ssh-via-iap-only"
-  network       = google_compute_network.custom_vpc.id
-  direction     = "INGRESS"
-  priority      = 1000
-  source_ranges = ["35.235.240.0/20"] # Google Identity-Aware Proxy
-
-  allow {
-    protocol = "tcp"
-    ports    = ["22"]
-  }
-
-  log_config {
-    metadata = "INCLUDE_ALL_METADATA"
-  }
+module "vpc_network" {
+  source                  = "./modules/network"
+  network_name            = "sec-custom-vpc"
+  auto_create_subnetworks = false
+  enable_flow_logs        = true
 }`
         },
         {
-          id: "gsp321-multi-vpc-gke",
+          id: "gcp-multi-vpc-gke-wordpress-deployment",
           featured: false,
-          category: "Networking",
-          status: "Verified Lab · GSP321",
+          category: "Networking & GKE",
+          status: "Live Repo · HCL",
           verified: true,
-          title: "Multi-VPC Segmentation & GKE Workload Isolation",
-          repoName: "gcp-multi-vpc-gke-segmentation",
-          repoUrl: "https://github.com/adrianjadev/gcp-multi-vpc-gke-segmentation",
-          summary: "Custom-mode dev and prod VPCs separated across four /20 subnets with a dual-NIC management bastion, GKE workload backed by Cloud SQL Auth Proxy, and role-scoped Cloud Monitoring.",
-          problem: "Auto-mode VPCs flatten trust boundaries, letting compromised application workloads reach management planes or production databases.",
+          title: "Multi-VPC Segmentation & GKE Workload Deployment",
+          repoName: "gcp-multi-vpc-gke-wordpress-deployment",
+          repoUrl: "https://github.com/adrianjadev/gcp-multi-vpc-gke-wordpress-deployment",
+          summary: "Custom-mode development and production VPC architecture separating application and management subnets, fronted by a dual-NIC bastion host and GKE workloads connecting privately to Cloud SQL.",
+          problem: "Flat default VPC topologies collapse environment trust boundaries, increasing lateral movement risk between application pods, management hosts, and database tiers.",
           controls: [
-            "Provisioned custom-mode VPCs (griffin-dev-vpc, griffin-prod-vpc) separating application and management tiers.",
-            "Deployed a dual-NIC bastion host restricted to management subnets so application nodes never expose direct public SSH.",
-            "Connected GKE pods to Cloud SQL via the Auth Proxy sidecar and delegated observability strictly via roles/monitoring.editor."
+            "Provisioned separate custom-mode VPCs with non-overlapping /20 CIDRs isolating workload and management tiers.",
+            "Restricted administrative SSH access through a dedicated dual-NIC management bastion rather than public workload IPs.",
+            "Scoped GKE workload database access via Cloud SQL Auth Proxy and least-privilege observability IAM roles."
           ],
-          verification: "Completed GSP321 Challenge Lab; validated subnet isolation, Cloud Monitoring uptime alerts, and scoped IAM bindings.",
-          stack: ["GCP VPC", "GKE", "Dual-NIC Bastion", "Cloud SQL Proxy", "Cloud IAM"],
+          verification: "Published as a live public HCL repository (adrianjadev/gcp-multi-vpc-gke-wordpress-deployment) implementing segmented multi-VPC GKE deployment.",
+          stack: ["GCP VPC", "GKE", "Terraform", "Dual-NIC Bastion", "Cloud SQL Proxy"],
           diagramType: "multi-vpc",
-          artifactFilename: "vpc-segmentation.tf",
-          artifactCode: `resource "google_compute_network" "dev_vpc" {
+          artifactFilename: "reference-multi-vpc.tf",
+          artifactCode: `# Reference pattern — inspect full deployment in adrianjadev/gcp-multi-vpc-gke-wordpress-deployment
+resource "google_compute_network" "dev_vpc" {
   name                    = "griffin-dev-vpc"
   auto_create_subnetworks = false
 }
@@ -2378,109 +2366,111 @@ resource "google_compute_subnetwork" "dev_mgmt" {
 }`
         },
         {
-          id: "iam-least-privilege-auditor",
+          id: "gcp-iam-custom-role-audit",
           featured: false,
           category: "IAM & Zero Trust",
-          status: "Security Blueprint",
-          verified: false,
-          title: "Least-Privilege IAM & Custom Role Policy Auditor",
-          repoName: "gcp-iam-least-privilege-lab",
-          repoUrl: "https://github.com/adrianjadev/gcp-iam-least-privilege-lab",
-          summary: "Declarative custom IAM roles paired with an automated Python/gcloud auditor flagging primitive Owner/Editor assignments, stale user-managed SA keys, and unconditioned bindings.",
-          problem: "Broad primitive roles and static JSON service account keys expand blast radius during credential compromise and break least-privilege compliance.",
+          status: "Live Repo · HCL",
+          verified: true,
+          title: "Least-Privilege Custom IAM Roles & Policy Audit",
+          repoName: "gcp-iam-custom-role-audit",
+          repoUrl: "https://github.com/adrianjadev/gcp-iam-custom-role-audit",
+          summary: "Terraform-managed GCP custom IAM roles and policy audit controls replacing broad primitive Owner/Editor assignments with narrowly scoped, version-controlled permissions.",
+          problem: "Over-privileged basic roles and untracked IAM policy bindings dramatically widen blast radius when an identity or service account is compromised.",
           controls: [
-            "Authored version-controlled custom read-only role definitions in YAML replacing basic Viewer/Editor assignments.",
-            "Built an audit check that flags primitive roles and user-managed service account keys older than 90 days.",
-            "Documented SSO federation and time-bound IAM Conditions for break-glass elevation."
+            "Codified granular GCP custom IAM roles in Terraform HCL so every permission grant is peer-reviewed in Git.",
+            "Enforced separation of duties by replacing primitive project-wide roles with minimal task-specific permission sets.",
+            "Established repeatable IAM policy auditing to detect drift and enforce Zero-Trust identity boundaries."
           ],
-          verification: "Verified non-zero CI exits when sample IAM policies introduce roles/owner or static key drift.",
-          stack: ["GCP IAM", "SSO", "IAM Conditions", "Python", "gcloud CLI"],
+          verification: "Published as a live public HCL repository (adrianjadev/gcp-iam-custom-role-audit) managing declarative custom role lifecycle on GCP.",
+          stack: ["GCP IAM", "Custom Roles", "Terraform", "Zero-Trust", "Policy Audit"],
           diagramType: "iam-flow",
-          artifactFilename: "auditor-role.yaml",
-          artifactCode: `title: "Cloud Security Posture Auditor"
-description: "Minimal read-only role replacing primitive Viewer/Editor bindings."
-stage: "GA"
-includedPermissions:
-  - compute.firewalls.list
-  - compute.networks.list
-  - iam.roles.get
-  - iam.serviceAccounts.list
-  - iam.serviceAccountKeys.list
-  - resourcemanager.projects.getIamPolicy
-  - cloudkms.cryptoKeys.list`
+          artifactFilename: "reference-custom-role.tf",
+          artifactCode: `# Reference pattern — inspect full IAM audit config in adrianjadev/gcp-iam-custom-role-audit
+resource "google_project_iam_custom_role" "security_auditor" {
+  role_id     = "securityPostureAuditor"
+  title       = "Security Posture Auditor"
+  description = "Least-privilege read-only role replacing primitive Viewer/Editor bindings."
+  permissions = [
+    "compute.firewalls.list",
+    "compute.networks.list",
+    "iam.roles.get",
+    "iam.serviceAccounts.list",
+    "resourcemanager.projects.getIamPolicy"
+  ]
+}`
         },
         {
-          id: "distroless-k8s-hardening",
+          id: "gcp-vpc-firewall-perimeter-lab",
           featured: false,
-          category: "Containers & KMS",
-          status: "Security Blueprint",
-          verified: false,
-          title: "Distroless Container Hardening & Trivy CI Gate",
-          repoName: "k8s-container-hardening-lab",
-          repoUrl: "https://github.com/adrianjadev/k8s-container-hardening-lab",
-          summary: "Before-and-after container hardening study migrating a root-user image to a multi-stage distroless build with strict Kubernetes Pod SecurityContext controls and Trivy CVE gating.",
-          problem: "Default container base images ship package managers, shells, and UID 0 execution, inflating attack surface and post-exploit impact.",
+          category: "Networking & GKE",
+          status: "Live Repo · Dec 2026",
+          verified: true,
+          title: "VPC Firewall Perimeter & Ingress Hardening Lab",
+          repoName: "gcp-vpc-firewall-perimeter-lab",
+          repoUrl: "https://github.com/adrianjadev/gcp-vpc-firewall-perimeter-lab",
+          summary: "Declarative GCP VPC firewall perimeter rules enforcing default-deny posture, tag-scoped ingress allowlists, Identity-Aware Proxy (IAP) administrative access, and full firewall telemetry logging.",
+          problem: "Permissive 0.0.0.0/0 SSH/RDP rules and unlogged firewall exceptions expose cloud workloads to automated scanning, brute-force attacks, and blind-spot exploitation.",
           controls: [
-            "Refactored into a multi-stage Dockerfile targeting distroless static non-root (UID 65532) with zero shell binaries.",
-            "Enforced readOnlyRootFilesystem, allowPrivilegeEscalation: false, and capabilities drop ALL in Kubernetes manifests.",
-            "Added a GitHub Actions Trivy gate blocking merges on CRITICAL or fixable HIGH vulnerabilities."
+            "Replaced broad ingress rules with priority-ordered VPC firewall policies restricted by network tags and source CIDRs.",
+            "Constrained administrative SSH strictly to Google Identity-Aware Proxy (35.235.240.0/20) rather than open internet ingress.",
+            "Enabled firewall rule logging (INCLUDE_ALL_METADATA) to feed detection and incident investigation pipelines."
           ],
-          verification: "Measured Trivy CVE reduction between baseline and distroless builds and verified immutable root filesystem behavior.",
-          stack: ["Kubernetes", "Docker", "Distroless", "Trivy", "GitHub Actions"],
-          diagramType: "container-ci",
-          artifactFilename: "Dockerfile.hardened",
-          artifactCode: `FROM golang:1.22-alpine AS builder
-WORKDIR /src
-COPY go.mod go.sum ./
-RUN go mod download
-COPY . .
-RUN CGO_ENABLED=0 GOOS=linux go build -trimpath -ldflags="-s -w" -o /out/app .
+          verification: "Published as a live public HCL repository (adrianjadev/gcp-vpc-firewall-perimeter-lab, Dec 2026).",
+          stack: ["VPC Firewalls", "IAP", "Terraform", "Network Segmentation", "Cloud Logging"],
+          diagramType: "perimeter-flow",
+          artifactFilename: "reference-firewall.tf",
+          artifactCode: `# Reference pattern — inspect full ruleset in adrianjadev/gcp-vpc-firewall-perimeter-lab
+resource "google_compute_firewall" "allow_iap_ssh" {
+  name          = "allow-ssh-via-iap-only"
+  network       = google_compute_network.perimeter_vpc.id
+  direction     = "INGRESS"
+  priority      = 1000
+  source_ranges = ["35.235.240.0/20"] # Identity-Aware Proxy
+  target_tags   = ["iap-admin"]
 
-# Zero shell, zero package manager, non-root runtime
-FROM gcr.io/distroless/static-debian12:nonroot
-USER nonroot:nonroot
-COPY --from=builder /out/app /app
-EXPOSE 8080
-ENTRYPOINT ["/app"]`
-        },
-        {
-          id: "kms-cmek-vault",
-          featured: false,
-          category: "Containers & KMS",
-          status: "Security Blueprint",
-          verified: false,
-          title: "Cloud KMS Key Lifecycle & CMEK Storage Vault",
-          repoName: "gcp-kms-data-protection-lab",
-          repoUrl: "https://github.com/adrianjadev/gcp-kms-data-protection-lab",
-          summary: "Terraform-provisioned Cloud KMS key rings enforcing 90-day automatic symmetric rotation, CMEK-encrypted Cloud Storage buckets, and public-access prevention for restricted PII.",
-          problem: "Sensitive cloud data stored without customer-managed encryption keys, rotation schedules, or bucket access guards increases compliance and leak risk.",
-          controls: [
-            "Provisioned Cloud KMS symmetric keys with 90-day automatic rotation and prevent_destroy lifecycle guards.",
-            "Enforced CMEK encryption, uniform bucket-level access, and public_access_prevention on storage buckets.",
-            "Mapped data classification tiers (Public, Internal, Confidential, Restricted PII) to encryption controls."
-          ],
-          verification: "Verified key rotation state via gcloud kms keys versions list and confirmed unauthorized decrypt denials.",
-          stack: ["Cloud KMS", "CMEK", "Cloud Storage", "Terraform", "Data Protection"],
-          diagramType: "kms-flow",
-          artifactFilename: "kms-vault.tf",
-          artifactCode: `resource "google_kms_crypto_key" "pii_cmek" {
-  name            = "pii-vault-cmek"
-  key_ring        = google_kms_key_ring.sec_ring.id
-  rotation_period = "7776000s" # 90-day automatic rotation
-
-  lifecycle {
-    prevent_destroy = true
+  allow {
+    protocol = "tcp"
+    ports    = ["22"]
   }
-}
 
-resource "google_storage_bucket" "restricted_vault" {
-  name                        = "\${var.project_id}-restricted-vault"
-  location                    = var.region
-  uniform_bucket_level_access = true
-  public_access_prevention    = "enforced"
+  log_config {
+    metadata = "INCLUDE_ALL_METADATA"
+  }
+}`
+        },
+        {
+          id: "gcp-xss-vuln-scan-remediation",
+          featured: false,
+          category: "AppSec & DevSecOps",
+          status: "Live Repo · Dec 2026",
+          verified: true,
+          title: "GCP XSS Vulnerability Scanning & Remediation",
+          repoName: "gcp-xss-vuln-scan-remediation",
+          repoUrl: "https://github.com/adrianjadev/gcp-xss-vuln-scan-remediation",
+          summary: "End-to-end Google Cloud application security lab covering automated Cross-Site Scripting (XSS) vulnerability discovery, input/output encoding remediation, and IaC-backed defense verification.",
+          problem: "Unsanitized user input and missing output encoding expose web applications to XSS payload injection, session hijacking, and client-side credential theft.",
+          controls: [
+            "Provisioned a reproducible GCP test target via Terraform HCL to safely execute vulnerability scans and verify fixes.",
+            "Triaged Cross-Site Scripting (XSS) findings, applying strict context-aware output encoding and defensive HTTP headers.",
+            "Documented scan-to-remediation verification steps so regressions are caught prior to production deployment."
+          ],
+          verification: "Published as a live public HCL repository (adrianjadev/gcp-xss-vuln-scan-remediation, Dec 2026).",
+          stack: ["GCP", "XSS Remediation", "Vuln Scanning", "Terraform", "DevSecOps"],
+          diagramType: "appsec-ci",
+          artifactFilename: "reference-security-headers.tf",
+          artifactCode: `# Reference pattern — inspect full scan & remediation lab in adrianjadev/gcp-xss-vuln-scan-remediation
+resource "google_compute_security_policy" "xss_edge_guard" {
+  name        = "xss-remediation-edge-policy"
+  description = "Defense-in-depth Cloud Armor XSS mitigation paired with app-layer encoding."
 
-  encryption {
-    default_kms_key_name = google_kms_crypto_key.pii_cmek.id
+  rule {
+    action   = "deny(403)"
+    priority = 1000
+    match {
+      expr {
+        expression = "evaluatePreconfiguredExpr('xss-v33-stable')"
+      }
+    }
   }
 }`
         }
@@ -2488,42 +2478,42 @@ resource "google_storage_bucket" "restricted_vault" {
 
       notes: [
         {
-          id: "gsp345-terraform-hygiene",
+          id: "modular-terraform-hygiene",
           date: "Nov 2026",
           readTime: "3 min",
-          title: "Scoring 100/100 on GSP345: Terraform Modules & Remote State Hygiene",
-          excerpt: "Turning ad-hoc console changes into auditable GCP modules, isolating GCS state, and gating PRs with static security checks.",
-          callout: "Infrastructure as Code only functions as a security control when state files are remote, versioned, and verified automatically before apply.",
+          title: "Shifting Security Left with Modular Terraform & Remote State Hygiene",
+          excerpt: "Structuring reusable GCP modules, isolating versioned GCS state, and validating security controls before terraform apply.",
+          callout: "Infrastructure as Code only functions as a security control when modules are reproducible, state is isolated remotely, and static security gates run before deployment.",
           paragraphs: [
-            "Completing the Build Infrastructure with Terraform on Google Cloud challenge lab (GSP345) reinforced why repeatable modules beat manual Cloud Console clicks. Every ad-hoc firewall rule or VM edit introduces drift that security teams cannot reliably audit.",
-            "Structuring compute, storage, and networking resources into clean Terraform modules—paired with a remote Cloud Storage backend—establishes a single auditable source of truth. In production workflows, running terraform fmt, terraform validate, and Checkov CIS GCP policies inside GitHub Actions catches misconfigurations before they reach cloud APIs.",
-            "Repository hygiene matters just as much: keeping terraform.tfstate, sensitive .tfvars, and static JSON keys out of Git via strict .gitignore rules and pre-commit secret scanning prevents credential leaks at the source."
+            "Building gcp-terraform-modular-infra reinforced why composable Terraform modules consistently outperform manual Cloud Console configuration. Every ad-hoc console change introduces undocumented drift that weakens auditability.",
+            "Separating networking, compute, and storage into clean HCL modules—backed by versioned Cloud Storage state—establishes a single reviewable source of truth. Pairing pull requests with terraform fmt, terraform validate, Checkov, and Gitleaks catches overly permissive policies before they touch cloud APIs.",
+            "Repository discipline completes the control: strict .gitignore rules keep terraform.tfstate, sensitive .tfvars, and service account keys out of version control from day one."
           ]
         },
         {
-          id: "iam-sso-boundaries",
-          date: "Nov 2026",
-          readTime: "3 min",
-          title: "Least-Privilege IAM & SSO Trust Boundaries on Google Cloud",
-          excerpt: "Eliminating basic Owner/Editor roles with scoped custom roles, IAM Conditions, and keyless Workload Identity Federation.",
-          callout: "Assume every identity can be compromised: narrow permissions by default, bind temporary elevation to conditions, and eliminate static JSON keys.",
-          paragraphs: [
-            "Studying cloud access controls, SSO federation, and risk management highlights a recurring root cause behind cloud incidents: overly broad roles paired with long-lived static credentials.",
-            "Enforcing least privilege on Google Cloud starts with three disciplined habits: federating human identities through SSO, replacing primitive Owner/Editor roles with minimal predefined or custom roles, and attaching IAM Conditions whenever elevated access must be time-bound.",
-            "For workloads running on GKE or CI runners like GitHub Actions, Workload Identity Federation removes the operational risk of downloading, storing, and rotating JSON service account keys altogether."
-          ]
-        },
-        {
-          id: "gsp321-multi-vpc-notes",
-          date: "Nov 2026",
+          id: "vpc-segmentation-firewall-perimeters",
+          date: "Dec 2026",
           readTime: "4 min",
-          title: "Dual-NIC Bastion Isolation & GKE Hardening (GSP321 Field Notes)",
-          excerpt: "Separating application and management planes across custom-mode VPCs and delegating observability strictly via monitoring.editor.",
-          callout: "Default auto-mode VPCs flatten trust boundaries. Custom-mode VPCs with non-overlapping CIDRs and dedicated management planes contain lateral movement.",
+          title: "Multi-VPC Segmentation, Dual-NIC Bastions & Firewall Perimeters on GCP",
+          excerpt: "Containing lateral movement with custom-mode VPCs, tag-scoped firewall rules, IAP administration, and firewall logging.",
+          callout: "Default auto-mode VPCs and open SSH rules collapse trust boundaries. Custom-mode VPCs paired with priority-ordered firewall perimeters isolate workloads by default.",
           paragraphs: [
-            "In the Develop Your Google Cloud Network challenge lab (GSP321), separating development (griffin-dev-vpc) and production (griffin-prod-vpc) into custom-mode VPCs with distinct /20 application and management subnets demonstrates defense-in-depth networking.",
-            "Attaching a dual-NIC bastion strictly across the management subnets (griffin-dev-mgmt and griffin-prod-mgmt) keeps administrative SSH traffic off the application tier. In hardened production deployments, pairing that pattern with Identity-Aware Proxy (IAP) eliminates public SSH exposure entirely.",
-            "Finally, scoping operational access solely with roles/monitoring.editor lets teams inspect uptime checks and alerts without inheriting compute or IAM modification rights."
+            "Across gcp-multi-vpc-gke-wordpress-deployment and gcp-vpc-firewall-perimeter-lab, the recurring architectural principle is defense-in-depth: separate environments into custom-mode VPCs with non-overlapping /20 subnets and dedicate separate paths for application and management traffic.",
+            "Instead of exposing workload instances directly to public SSH, routing administrative sessions through a dual-NIC management bastion or Google Identity-Aware Proxy (35.235.240.0/20) dramatically shrinks the externally reachable attack surface.",
+            "Enabling INCLUDE_ALL_METADATA firewall logging turns perimeter rules from passive blockers into actionable telemetry for threat detection and root cause analysis."
+          ]
+        },
+        {
+          id: "iam-least-privilege-appsec",
+          date: "Dec 2026",
+          readTime: "3 min",
+          title: "Custom IAM Roles & Automated XSS Remediation Workflows",
+          excerpt: "Eliminating primitive Owner/Editor bindings and closing the loop from vulnerability scan discovery to verified application fixes.",
+          callout: "Assume both identities and web endpoints will be probed: minimize every IAM role by default and verify every application vulnerability fix with repeatable scans.",
+          paragraphs: [
+            "In gcp-iam-custom-role-audit, replacing project-wide primitive roles with declarative custom IAM roles makes permission sprawl visible during code review. Every additional permission must justify its operational need.",
+            "At the application layer, gcp-xss-vuln-scan-remediation demonstrates the full shift-left loop: stand up reproducible cloud infrastructure as code, scan for Cross-Site Scripting (XSS) vectors, remediate root-cause input/output handling, and re-scan to prove the exposure is closed.",
+            "Combining cloud identity hygiene, network perimeter hardening, and application remediation creates layered security where no single misconfiguration leads to full compromise."
           ]
         }
       ],
@@ -2552,7 +2542,7 @@ resource "google_storage_bucket" "restricted_vault" {
             "Advanced Troubleshooting – Diagnosed and resolved complex website functionality issues, accurately isolating root causes between core functions and client-side customizations.",
             "Systems Integration – Configured and supported critical payment processing integrations, including CyberSource, SAML, PayPal Express, and Merchant e-Solutions.",
             "Knowledge Management – Coordinated weekly Knowledge Base Maintenance Reviews to keep team technical documentation current and accessible.",
-            "Key Recognition – Accelerated promotion from Associate to Engineer within 16 months based on technical excellence"
+            "Key Recognition – Accelerated promotion from Associate to Engineer within 16 months based on technical excellence."
           ]
         },
         {
@@ -2570,55 +2560,87 @@ resource "google_storage_bucket" "restricted_vault" {
           role: "Junior Full Stack Engineer",
           org: "STRIDE Consulting Inc. | Internship",
           bullets: [
-          "Application Development & Testing – Programmed, debugged, and tested code for new software applications and maintained legacy systems.",
-          "Full-Stack Exploration – Expanded technical stack capabilities by supporting legacy applications, building and testing integrations with Python/Django, Node.js, React.js, SQL, MongoDB, and C++ (Qt Framework)."
+            "Application Development & Testing – Programmed, debugged, and tested code for new software applications and maintained legacy systems.",
+            "Full-Stack Exploration – Expanded technical stack capabilities by supporting legacy applications, building and testing integrations with Python/Django, Node.js, React.js, SQL, MongoDB, and C++ (Qt Framework)."
           ]
         }
       ],
 
       capabilities: [
         {
-          pillar: "Identity & Access",
-          items: ["GCP Cloud IAM", "Custom Roles", "IAM Conditions", "SSO Federation", "Workload Identity", "Zero Trust"]
+          pillar: "Cloud Platform & Networking",
+          items: ["GCP", "VPC", "Cloud NAT", "Firewall Rules", "Load Balancing", "Compute Engine", "Cloud Storage"]
         },
         {
-          pillar: "Cloud Network & Perimeter",
-          items: ["Custom-Mode VPC", "VPC Firewalls", "Identity-Aware Proxy", "Bastion Isolation", "Cloud Monitoring", "Segmentation"]
+          pillar: "Security & Architecture",
+          items: ["Zero-Trust", "Least-Privilege IAM", "SSO", "Network Segmentation", "Defense-in-Depth", "Threat Detection"]
         },
         {
-          pillar: "IaC & DevSecOps",
-          items: ["Terraform HCL", "GCS Remote State", "GitHub Actions", "Checkov", "Gitleaks", "gcloud CLI"]
+          pillar: "IaC & Containers",
+          items: ["Terraform", "HCL", "Reusable Modules", "Remote State", "Drift & Lifecycle", "Kubernetes (GKE)", "Docker"]
         },
         {
-          pillar: "Workloads & Data Protection",
-          items: ["GKE Hardening", "Distroless Containers", "Trivy CVE Scans", "Cloud KMS / CMEK", "Python", "Bash"]
+          pillar: "DevSecOps, CI/CD & Scripting",
+          items: ["Git", "GitHub Actions", "Checkov", "Trivy", "Gitleaks", "Linux", "Bash", "YAML", "JSON"]
         }
       ],
 
       credentials: [
         {
-          code: "SEC",
+          code: "CYB",
+          title: "Google Cybersecurity Professional Certificate",
+          issuer: "Google · Completed Specialization",
+          status: "Completed",
+          verified: true,
+          url: "https://www.skills.google/public_profiles/a9518546-af4d-48b3-900f-64afda9d132c"
+        },
+        {
+          code: "GCS",
           title: "Google Cloud Cybersecurity Certificate",
-          issuer: "Google Cloud Skills · Course 3 (Access Controls & Risk)",
+          issuer: "Google Cloud Skills",
           status: "In Progress",
           verified: false,
           url: "https://www.skills.google/public_profiles/a9518546-af4d-48b3-900f-64afda9d132c"
         },
         {
-          code: "EH",
-          title: "Cisco: Ethical Hacking",
-          issuer: "Cisco Networking Academy",
+          code: "ACE",
+          title: "Google Cloud Associate Cloud Engineer (ACE)",
+          issuer: "Google Cloud Certification",
           status: "In Progress",
           verified: false,
-          url: "https://www.netacad.com/"
+          url: "https://cloud.google.com/learn/certification/cloud-engineer"
         },
         {
-          code: "GCP",
-          title: "Associate Cloud Engineer → Professional Cloud Security Engineer",
-          issuer: "Google Cloud Certification Track",
-          status: "Target Track",
+          code: "PCSE",
+          title: "Google Cloud Professional Cloud Security Engineer (PCSE)",
+          issuer: "Google Cloud Certification",
+          status: "In Progress",
           verified: false,
           url: "https://cloud.google.com/learn/certification/cloud-security-engineer"
+        },
+        {
+          code: "PCA",
+          title: "Google Cloud Professional Cloud Architect (PCA)",
+          issuer: "Google Cloud Certification",
+          status: "In Progress",
+          verified: false,
+          url: "https://cloud.google.com/learn/certification/cloud-architect"
+        },
+        {
+          code: "IaC",
+          title: "Terraform Associate & Certified Kubernetes Security Specialist (CKS)",
+          issuer: "HashiCorp · CNCF",
+          status: "In Progress",
+          verified: false,
+          url: "https://github.com/adrianjadev"
+        },
+        {
+          code: "SEC+",
+          title: "AWS Certified Security – Specialty · (ISC2) CCSP / Azure AZ-500",
+          issuer: "Multi-Cloud Security Track",
+          status: "In Progress",
+          verified: false,
+          url: "https://github.com/adrianjadev"
         }
       ]
     };
@@ -2697,7 +2719,7 @@ resource "google_storage_bucket" "restricted_vault" {
     }
 
     /* =========================================================================
-       LIVE GITHUB REPOSITORIES HOOK (With Offline / Sandbox Graceful Fallback)
+       LIVE GITHUB REPOSITORIES HOOK (Enriches Pinned Repos + Pulls New Ones)
        ========================================================================= */
     function formatRepoDate(iso) {
       if (!iso) return "";
@@ -2709,22 +2731,22 @@ resource "google_storage_bucket" "restricted_vault" {
       }
     }
 
-    function useGitHubRepos(username, fallbackRepos, enabled, maxRepos) {
+    function useGitHubRepos(username, pinnedRepos, enabled, maxRepos) {
       const [state, setState] = React.useState({
-        repos: fallbackRepos,
-        status: enabled ? "loading" : "fallback",
-        liveCount: 0,
+        repos: pinnedRepos,
+        status: enabled ? "loading" : "pinned",
+        liveCount: pinnedRepos.length,
         avatarUrl: ""
       });
       const [nonce, setNonce] = React.useState(0);
 
       React.useEffect(() => {
         if (!enabled || !username) {
-          setState({ repos: fallbackRepos, status: "fallback", liveCount: 0, avatarUrl: "" });
+          setState({ repos: pinnedRepos, status: "pinned", liveCount: pinnedRepos.length, avatarUrl: "" });
           return;
         }
 
-        const cacheKey = `aj-gh-repos:pushed:${username}`;
+        const cacheKey = `aj-gh-repos-v3:${username}`;
         if (nonce === 0) {
           try {
             const cached = JSON.parse(sessionStorage.getItem(cacheKey) || "null");
@@ -2735,11 +2757,12 @@ resource "google_storage_bucket" "restricted_vault" {
           } catch (_) {}
         }
 
+        const pinnedByName = new Map(pinnedRepos.map((r, idx) => [r.name.toLowerCase(), { ...r, order: idx }]));
         const controller = new AbortController();
         const timer = setTimeout(() => controller.abort(), 4500);
         setState(prev => ({ ...prev, status: "loading" }));
 
-        fetch(`https://api.github.com/users/${encodeURIComponent(username)}/repos?sort=pushed&direction=desc&per_page=100&type=owner`, {
+        fetch(`https://api.github.com/users/${encodeURIComponent(username)}/repos?sort=pushed&per_page=30&type=owner`, {
           headers: { Accept: "application/vnd.github+json" },
           signal: controller.signal
         })
@@ -2752,33 +2775,39 @@ resource "google_storage_bucket" "restricted_vault" {
             if (!Array.isArray(raw)) throw new Error("Unexpected response");
             const rawAvatar = raw[0] && raw[0].owner && raw[0].owner.avatar_url ? raw[0].owner.avatar_url : "";
             const apiAvatar = rawAvatar ? `${rawAvatar}${rawAvatar.includes("?") ? "&" : "?"}s=400` : "";
+            const lowerUser = username.toLowerCase();
+
             const mapped = raw
-              .filter(r => !r.fork && !r.archived && r.name.toLowerCase() !== `${username.toLowerCase()}.github.io`)
-              .sort((a, b) => new Date(b.pushed_at || b.updated_at || 0) - new Date(a.pushed_at || a.updated_at || 0))
-              .slice(0, maxRepos)
-              .map(r => ({
-                name: r.name,
-                description: r.description || "Cloud security engineering repository.",
-                language: r.language || "Docs",
-                topics: Array.isArray(r.topics) ? r.topics : [],
-                url: r.html_url,
-                cloneUrl: r.clone_url,
-                stars: r.stargazers_count || 0,
-                forks: r.forks_count || 0,
-                updated: formatRepoDate(r.pushed_at || r.updated_at),
-                featured: r.name === PORTFOLIO.projectsHub.name
-              }));
+              .filter(r => !r.archived && !r.fork && r.name.toLowerCase() !== `${lowerUser}.github.io` && r.name.toLowerCase() !== lowerUser)
+              .map(r => {
+                const curated = pinnedByName.get(r.name.toLowerCase());
+                return {
+                  name: r.name,
+                  description: r.description || (curated ? curated.description : "Cloud security and infrastructure repository."),
+                  language: r.language || (curated ? curated.language : "Docs"),
+                  topics: (Array.isArray(r.topics) && r.topics.length > 0) ? r.topics : (curated ? curated.topics : []),
+                  url: r.html_url,
+                  cloneUrl: r.clone_url,
+                  stars: r.stargazers_count || 0,
+                  forks: r.forks_count || 0,
+                  updated: formatRepoDate(r.pushed_at || r.updated_at),
+                  pinned: !!curated,
+                  _order: curated ? curated.order : 999
+                };
+              })
+              .sort((a, b) => a._order - b._order)
+              .slice(0, maxRepos);
 
             if (mapped.length > 0) {
               try { sessionStorage.setItem(cacheKey, JSON.stringify({ ts: Date.now(), repos: mapped, avatarUrl: apiAvatar })); } catch (_) {}
               setState({ repos: mapped, status: "live", liveCount: mapped.length, avatarUrl: apiAvatar });
             } else {
-              setState({ repos: fallbackRepos, status: "empty", liveCount: 0, avatarUrl: apiAvatar });
+              setState({ repos: pinnedRepos, status: "pinned", liveCount: pinnedRepos.length, avatarUrl: apiAvatar });
             }
           })
           .catch(() => {
             clearTimeout(timer);
-            setState({ repos: fallbackRepos, status: "fallback", liveCount: 0, avatarUrl: "" });
+            setState({ repos: pinnedRepos, status: "pinned", liveCount: pinnedRepos.length, avatarUrl: "" });
           });
 
         return () => {
@@ -2803,22 +2832,22 @@ resource "google_storage_bucket" "restricted_vault" {
       if (type === "multi-vpc") {
         return h("svg", { viewBox: "0 0 580 212", width: "100%", role: "img", "aria-label": "Multi-VPC Segmentation Topology" },
           h("rect", { x: "10", y: "12", width: "248", height: "188", rx: "7", fill: "none", stroke: "var(--border-strong)", strokeDasharray: "4 3", strokeWidth: "1.2" }),
-          h("text", { x: "22", y: "30", ...titleT }, "griffin-dev-vpc (custom)"),
+          h("text", { x: "22", y: "30", ...titleT }, "dev-vpc (custom mode)"),
           h("rect", { x: "22", y: "42", width: "224", height: "64", ...box }),
-          h("text", { x: "32", y: "62", ...titleT }, "griffin-dev-wp  192.168.16.0/20"),
+          h("text", { x: "32", y: "62", ...titleT }, "dev-app-subnet  192.168.16.0/20"),
           h("text", { x: "32", y: "79", ...subT }, "GKE Nodes + Cloud SQL Auth Proxy"),
-          h("text", { x: "32", y: "94", ...subT }, "-> griffin-dev-db (Private Path)"),
+          h("text", { x: "32", y: "94", ...subT }, "-> Private DB Connection"),
           h("rect", { x: "22", y: "120", width: "224", height: "66", ...box }),
-          h("text", { x: "32", y: "142", ...titleT }, "griffin-dev-mgmt 192.168.32.0/20"),
+          h("text", { x: "32", y: "142", ...titleT }, "dev-mgmt-subnet 192.168.32.0/20"),
           h("text", { x: "32", y: "159", ...subT }, "NIC 0 · SSH Management Plane"),
 
           h("rect", { x: "322", y: "12", width: "248", height: "188", rx: "7", fill: "none", stroke: "var(--border-strong)", strokeDasharray: "4 3", strokeWidth: "1.2" }),
-          h("text", { x: "334", y: "30", ...titleT }, "griffin-prod-vpc (custom)"),
+          h("text", { x: "334", y: "30", ...titleT }, "prod-vpc (custom mode)"),
           h("rect", { x: "334", y: "42", width: "224", height: "64", ...box }),
-          h("text", { x: "344", y: "62", ...titleT }, "griffin-prod-wp 192.168.48.0/20"),
+          h("text", { x: "344", y: "62", ...titleT }, "prod-app-subnet 192.168.48.0/20"),
           h("text", { x: "344", y: "79", ...subT }, "Isolated Production Tier"),
           h("rect", { x: "334", y: "120", width: "224", height: "66", ...box }),
-          h("text", { x: "344", y: "142", ...titleT }, "griffin-prod-mgmt 192.168.64.0/20"),
+          h("text", { x: "344", y: "142", ...titleT }, "prod-mgmt-subnet 192.168.64.0/20"),
           h("text", { x: "344", y: "159", ...subT }, "NIC 1 · Prod Admin Plane"),
 
           h("line", { x1: "246", y1: "153", x2: "334", y2: "153", stroke: "var(--jade)", strokeWidth: "1.6" }),
@@ -2830,23 +2859,24 @@ resource "google_storage_bucket" "restricted_vault" {
 
       const stages =
         type === "terraform-ci" ? [
-          ["01 · Terraform", "Modular HCL", false],
+          ["01 · Modules", "Reusable HCL", false],
           ["02 · Validate", "fmt + plan", false],
-          ["03 · Checkov", "CIS GCP Gate", true],
-          ["04 · GCS State", "IAP-Only VPC", false]
-        ] : type === "container-ci" ? [
-          ["01 · Builder", "Multi-Stage Go", false],
-          ["02 · Distroless", "Non-Root UID", false],
-          ["03 · Trivy CI", "Block Crit CVE", true],
-          ["04 · GKE Pod", "Read-Only FS", false]
-        ] : type === "kms-flow" ? [
-          ["01 · Classify", "Restricted PII", false],
-          ["02 · Cloud KMS", "90-Day CMEK", true],
-          ["03 · Vault", "No Public ACL", false]
+          ["03 · Sec Scan", "Checkov / Leaks", true],
+          ["04 · GCS State", "Versioned Infra", false]
+        ] : type === "perimeter-flow" ? [
+          ["01 · Edge", "Default Deny", false],
+          ["02 · IAP CIDR", "35.235.240/20", true],
+          ["03 · Tag Rules", "Scoped Ingress", false],
+          ["04 · Telemetry", "Firewall Logs", false]
+        ] : type === "appsec-ci" ? [
+          ["01 · Provision", "Terraform Lab", false],
+          ["02 · Scan", "XSS Discovery", true],
+          ["03 · Remediate", "Encode + WAF", false],
+          ["04 · Verify", "Clean Re-Scan", false]
         ] : [
-          ["01 · Identity", "SSO / Workload", false],
-          ["02 · Policy", "Custom + Cond.", true],
-          ["03 · CI Audit", "0 Basic Roles", false]
+          ["01 · Identity", "Principal Scope", false],
+          ["02 · Custom IAM", "Least Privilege", true],
+          ["03 · Policy Audit", "0 Basic Roles", false]
         ];
 
       const n = stages.length;
@@ -2894,7 +2924,7 @@ resource "google_storage_bucket" "restricted_vault" {
             ...[
               ["brief", "Security Brief"],
               ["topology", "Architecture"],
-              ["artifact", project.artifactFilename]
+              ["artifact", "HCL Pattern"]
             ].map(([id, label]) =>
               h("button", {
                 key: id,
@@ -2919,7 +2949,7 @@ resource "google_storage_bucket" "restricted_vault" {
                 )
               ),
               h("div", { className: "drawer-section" },
-                h("h4", null, "Verification Evidence"),
+                h("h4", null, "Live Repository"),
                 h("p", null, project.verification)
               ),
               h("div", { className: "drawer-section" },
@@ -2934,7 +2964,7 @@ resource "google_storage_bucket" "restricted_vault" {
             ) : null,
 
             tab === "artifact" ? h("div", { className: "drawer-section" },
-              h("h4", null, "Declarative IaC / Policy Snippet"),
+              h("h4", null, "Reference HCL Pattern — Full Source on GitHub"),
               h("div", { className: "code-frame" },
                 h("div", { className: "code-bar" },
                   h("span", null, project.artifactFilename),
@@ -2947,7 +2977,7 @@ resource "google_storage_bucket" "restricted_vault" {
 
           h("div", { className: "drawer-foot" },
             h("span", { style: { fontFamily: "var(--font-mono)", fontSize: "0.72rem", color: "var(--ink-muted)" } }, "Press ESC to close"),
-            h("a", { href: project.repoUrl, target: "_blank", rel: "noopener noreferrer", className: "btn btn-primary" }, "Open Repository ↗")
+            h("a", { href: project.repoUrl, target: "_blank", rel: "noopener noreferrer", className: "btn btn-primary" }, "Open Live Repo ↗")
           )
         )
       );
@@ -3004,11 +3034,11 @@ resource "google_storage_bucket" "restricted_vault" {
 
       const groups = React.useMemo(() => {
         const jump = [
-          { id: "sec-work", label: "Work & Security Blueprints", kind: "Section", run: () => { window.location.hash = "#work"; onClose(); } },
-          { id: "sec-repos", label: "Dedicated Projects & GitHub Repos", kind: "Section", run: () => { window.location.hash = "#repos"; onClose(); } },
-          { id: "sec-notes", label: "Engineering Field Notes", kind: "Section", run: () => { window.location.hash = "#notes"; onClose(); } },
-          { id: "sec-background", label: "Background & Capabilities", kind: "Section", run: () => { window.location.hash = "#background"; onClose(); } },
-          { id: "sec-credentials", label: "Credentials & Verification", kind: "Section", run: () => { window.location.hash = "#credentials"; onClose(); } }
+          { id: "sec-work", label: "Work & Live Security Labs", kind: "Section", run: () => { window.location.hash = "#work"; onClose(); } },
+          { id: "sec-repos", label: "Live GitHub Repositories", kind: "Section", run: () => { window.location.hash = "#repos"; onClose(); } },
+          { id: "sec-notes", label: "Architecture & Field Notes", kind: "Section", run: () => { window.location.hash = "#notes"; onClose(); } },
+          { id: "sec-background", label: "Background & Technical Stack", kind: "Section", run: () => { window.location.hash = "#background"; onClose(); } },
+          { id: "sec-credentials", label: "Certifications & Specializations", kind: "Section", run: () => { window.location.hash = "#credentials"; onClose(); } }
         ];
         const work = PORTFOLIO.projects.map(p => ({
           id: p.id, label: p.title, kind: p.category, run: () => { onSelectProject(p); onClose(); }
@@ -3031,7 +3061,7 @@ resource "google_storage_bucket" "restricted_vault" {
         const filter = (list) => !q ? list : list.filter(i => i.label.toLowerCase().includes(q) || i.kind.toLowerCase().includes(q));
         return [
           { title: "Case Studies", items: filter(work) },
-          { title: "Repositories", items: filter(repoItems) },
+          { title: "Live Repositories", items: filter(repoItems) },
           { title: "Field Notes", items: filter(notes) },
           { title: "Navigate", items: filter(jump) },
           { title: "Actions", items: filter(actions) }
@@ -3048,7 +3078,7 @@ resource "google_storage_bucket" "restricted_vault" {
               ref: inputRef,
               className: "palette-input",
               type: "text",
-              placeholder: "Search case studies, notes, or actions...",
+              placeholder: "Search repositories, notes, or actions...",
               value: query,
               onChange: (e) => setQuery(e.target.value),
               onKeyDown: (e) => { if (e.key === "Escape") onClose(); }
@@ -3103,7 +3133,7 @@ resource "google_storage_bucket" "restricted_vault" {
 
       const gh = useGitHubRepos(
         PORTFOLIO.githubHandle,
-        PORTFOLIO.fallbackRepos,
+        PORTFOLIO.pinnedRepos,
         PORTFOLIO.githubSync.enabled,
         PORTFOLIO.githubSync.maxRepos
       );
@@ -3184,10 +3214,9 @@ resource "google_storage_bucket" "restricted_vault" {
       );
 
       const syncLabel =
-        gh.status === "live" ? `Live · ${gh.liveCount} public repos`
+        gh.status === "live" ? `Live API · ${gh.liveCount} public repos`
         : gh.status === "loading" ? "Syncing GitHub…"
-        : gh.status === "empty" ? "0 public repos yet · Starter index"
-        : "Starter index · Live sync on GitHub Pages";
+        : `Pinned · ${gh.repos.length} live HCL repos`;
 
       const resolvedAvatarUrl = PORTFOLIO.avatarUrl || gh.avatarUrl;
       const toggleTheme = () => setTheme(t => (t === "light" ? "dark" : "light"));
@@ -3266,22 +3295,37 @@ resource "google_storage_bucket" "restricted_vault" {
                 ),
 
                 h("h1", { className: "hero-title" },
-                  "Designing verifiable ",
-                  h("span", { className: "accent-word" }, "cloud defenses"),
-                  " as code."
+                  "Security as code. ",
+                  h("span", { className: "accent-word" }, "Zero trust"),
+                  " by default."
                 ),
 
-                h("p", { className: "hero-lead" },
-                  "I'm ", h("strong", null, PORTFOLIO.name), ", aspiring Cloud Security Engineer focused on ",
-                  h("strong", null, "Google Cloud IAM, Zero-Trust VPC segmentation, Terraform IaC, and Kubernetes hardening"),
-                  ". Every completed lab is rebuilt into a clean, auditable GitHub blueprint with automated security checks.",
-                  " Currently, I work as a ",
-                  h("strong", null, "Security Engineer at the Google Operations Center")
-                  ," helping protect millions of users by investigating sophisticated attack vectors related to Phishing, Social Engineering, Malware attacks; and building automation to scale detection and response."
+                h("div", { className: "hero-bio" },
+                  h("p", { className: "hero-lead" },
+                    "I build, harden, and automate cloud environments with a focus on ",
+                    h("strong", null, "Google Cloud Platform (GCP)"), ", ",
+                    h("strong", null, "Infrastructure as Code (IaC)"), ", and ",
+                    h("strong", null, "DevSecOps"),
+                    " workflows. My work centers on shifting security left—enforcing least-privilege IAM, network segmentation, and reproducible Terraform deployments so security is built into the pipeline rather than bolted on afterward."
+                  ),
+                  h("p", { className: "hero-lead" },
+                    "Currently, I work as a ",
+                    h("strong", null, "Security Engineer"), " at the ",
+                    h("strong", null, "Google Operations Center"),
+                    ", helping protect millions of users by investigating sophisticated attack vectors related to Phishing, Social Engineering, Malware attacks; and building automation to scale detection and response."
+                  )
                 ),
 
                 h("div", { className: "hero-actions" },
-                h("a", { href: PORTFOLIO.resumeUrl, target: "_blank", rel: "noopener noreferrer", className: "btn btn-ghost" }, "CV/Resume (ATS) ↗"),
+                  h("a", { href: "#work", className: "btn btn-primary" }, "Inspect Live Labs"),
+                  h("button", { className: "btn btn-secondary", onClick: () => window.print() },
+                    h(Icon, { name: "print", size: 14 }),
+                    "Resume PDF"
+                  ),
+                  h("button", { className: "btn btn-secondary", onClick: copyEmail },
+                    h(Icon, { name: "copy", size: 14 }),
+                    copiedEmail ? "Copied" : "Copy Email"
+                  ),
                   h("a", { href: PORTFOLIO.githubUrl, target: "_blank", rel: "noopener noreferrer", className: "btn btn-ghost" }, "GitHub ↗"),
                   h("a", { href: PORTFOLIO.skillsProfileUrl, target: "_blank", rel: "noopener noreferrer", className: "btn btn-ghost" }, "Google Skills ↗"),
                   h("a", { href: PORTFOLIO.linkedinUrl, target: "_blank", rel: "noopener noreferrer", className: "btn btn-ghost" }, "LinkedIn ↗")
@@ -3312,7 +3356,7 @@ resource "google_storage_bucket" "restricted_vault" {
                     h("div", { className: "portrait-frame" },
                       h(ProfileAvatar, {
                         src: resolvedAvatarUrl,
-                        alt: `${PORTFOLIO.name} — Cloud Security Engineer`,
+                        alt: `${PORTFOLIO.name} — ${PORTFOLIO.role}`,
                         monogram: PORTFOLIO.monogram,
                         variant: "hero"
                       }),
@@ -3327,7 +3371,7 @@ resource "google_storage_bucket" "restricted_vault" {
                       h("span", null, `@${PORTFOLIO.githubHandle}`),
                       h("span", null, "↗")
                     ),
-                    h("div", { className: "portrait-role" }, `${PORTFOLIO.role} · Google Cloud`)
+                    h("div", { className: "portrait-role" }, `${PORTFOLIO.role} · GCP & DevSecOps`)
                   )
                 )
               )
@@ -3346,20 +3390,20 @@ resource "google_storage_bucket" "restricted_vault" {
             )
           ),
 
-          // WORK & SECURITY BLUEPRINTS
+          // WORK & LIVE SECURITY LABS
           h("section", { id: "work", className: "section reveal d2" },
             h("div", { className: "section-head" },
               h("div", null,
                 h("div", { className: "section-eyebrow" }, "Selected Work"),
-                h("h2", { className: "section-title" }, "Security Blueprints & Verified Labs")
+                h("h2", { className: "section-title" }, "Live Cloud Security Labs & IaC Repositories")
               ),
               h("div", { className: "section-meta" },
-                h("a", { href: PORTFOLIO.githubUrl, target: "_blank", rel: "noopener noreferrer" }, "All repositories ↗")
+                h("a", { href: `${PORTFOLIO.githubUrl}?tab=repositories`, target: "_blank", rel: "noopener noreferrer" }, "All repositories ↗")
               )
             ),
 
             h("div", { className: "filter-bar" },
-              h("div", { className: "filter-pills", role: "tablist", "aria-label": "Filter blueprints by domain" },
+              h("div", { className: "filter-pills", role: "tablist", "aria-label": "Filter labs by domain" },
                 ...categories.map(cat =>
                   h("button", {
                     key: cat,
@@ -3370,7 +3414,7 @@ resource "google_storage_bucket" "restricted_vault" {
                   }, cat)
                 )
               ),
-              h("span", { className: "filter-count" }, `${filteredProjects.length} ${filteredProjects.length === 1 ? "blueprint" : "blueprints"}`)
+              h("span", { className: "filter-count" }, `${filteredProjects.length} ${filteredProjects.length === 1 ? "repository" : "repositories"}`)
             ),
 
             h("div", { className: "work-grid" },
@@ -3402,50 +3446,50 @@ resource "google_storage_bucket" "restricted_vault" {
             )
           ),
 
-          // DEDICATED PROJECTS REPOSITORY & LIVE GITHUB LEDGER
+          // LIVE GITHUB REPOSITORY LEDGER
           h("section", { id: "repos", className: "section reveal d2" },
             h("div", { className: "section-head" },
               h("div", null,
                 h("div", { className: "section-eyebrow" }, "Open Source"),
-                h("h2", { className: "section-title" }, "Dedicated Projects Repository")
+                h("h2", { className: "section-title" }, "Live GitHub Repositories")
               ),
               h("div", { className: "sync-bar" },
-                h("span", { className: `sync-pill ${gh.status === "live" ? "live" : ""}` },
-                  gh.status === "live" ? h("span", { className: "jade-dot" }) : null,
+                h("span", { className: `sync-pill ${gh.status === "live" || gh.status === "pinned" ? "live" : ""}` },
+                  h("span", { className: "jade-dot" }),
                   syncLabel
                 ),
                 h("button", {
                   className: "mini-action-btn",
-                  onClick: () => { gh.refresh(); showToast("Checking GitHub API…"); },
+                  onClick: () => { gh.refresh(); showToast("Syncing live GitHub repositories…"); },
                   title: "Refresh live repositories from GitHub API",
                   "aria-label": "Refresh repositories"
                 }, h(Icon, { name: "refresh", size: 12 }), "Sync")
               )
             ),
 
-            // Dedicated Projects Hub Monorepo Card
+            // Live IaC Portfolio Spotlight Card
             h("div", { className: "repo-hub" },
               h("div", { className: "repo-hub-top" },
                 h("div", null,
                   h("a", {
-                    href: PORTFOLIO.projectsHub.url,
+                    href: PORTFOLIO.repoSpotlight.url,
                     target: "_blank",
                     rel: "noopener noreferrer",
                     className: "repo-hub-name"
                   },
                     h(Icon, { name: "repo", size: 16 }),
-                    PORTFOLIO.projectsHub.fullName
+                    PORTFOLIO.repoSpotlight.fullName
                   ),
-                  h("p", { className: "repo-hub-desc" }, PORTFOLIO.projectsHub.description)
+                  h("p", { className: "repo-hub-desc" }, PORTFOLIO.repoSpotlight.description)
                 ),
                 h("span", { className: "status-chip verified" },
                   h("span", { className: "jade-dot" }),
-                  "Primary Hub Repo"
+                  "5 Pinned HCL Repos"
                 )
               ),
 
               h("div", { className: "repo-tree" },
-                ...PORTFOLIO.projectsHub.structure.map(item =>
+                ...PORTFOLIO.repoSpotlight.pillars.map(item =>
                   h("div", { key: item.dir, className: "repo-tree-cell" },
                     h("span", { className: "repo-tree-dir" }, item.dir),
                     h("span", { className: "repo-tree-note" }, item.note)
@@ -3455,19 +3499,19 @@ resource "google_storage_bucket" "restricted_vault" {
 
               h("div", { className: "repo-hub-foot" },
                 h("span", { style: { fontFamily: "var(--font-mono)", fontSize: "0.72rem", color: "var(--ink-muted)" } },
-                  `git clone ${PORTFOLIO.projectsHub.cloneUrl}`
+                  `git clone ${PORTFOLIO.repoSpotlight.cloneUrl}`
                 ),
                 h("div", { className: "repo-actions" },
                   h("button", {
                     className: "mini-action-btn",
-                    onClick: () => copyText(`git clone ${PORTFOLIO.projectsHub.cloneUrl}`, "Copied git clone command")
-                  }, h(Icon, { name: "copy", size: 12 }), "Clone"),
+                    onClick: () => copyText(`git clone ${PORTFOLIO.repoSpotlight.cloneUrl}`, "Copied git clone command")
+                  }, h(Icon, { name: "copy", size: 12 }), "Clone Featured"),
                   h("a", {
-                    href: PORTFOLIO.projectsHub.url,
+                    href: PORTFOLIO.repoSpotlight.url,
                     target: "_blank",
                     rel: "noopener noreferrer",
                     className: "mini-action-btn"
-                  }, "Open Hub ↗")
+                  }, "All Repos ↗")
                 )
               )
             ),
@@ -3507,7 +3551,7 @@ resource "google_storage_bucket" "restricted_vault" {
                         h(Icon, { name: "repo", size: 13 }),
                         repo.name
                       ),
-                      repo.featured ? h("span", { className: "status-chip verified" }, "Hub") : null
+                      repo.pinned ? h("span", { className: "status-chip verified" }, "Pinned") : null
                     ),
                     h("p", { className: "repo-desc" }, repo.description),
                     h("div", { className: "repo-meta-line" },
@@ -3564,7 +3608,7 @@ resource "google_storage_bucket" "restricted_vault" {
             h("div", { className: "section-head" },
               h("div", null,
                 h("div", { className: "section-eyebrow" }, "Background"),
-                h("h2", { className: "section-title" }, "Experience & Core Capabilities")
+                h("h2", { className: "section-title" }, "Experience & Core Technical Stack")
               ),
               h("span", { className: "section-meta" }, "Expand roles for details")
             ),
@@ -3611,7 +3655,7 @@ resource "google_storage_bucket" "restricted_vault" {
             h("div", { className: "section-head" },
               h("div", null,
                 h("div", { className: "section-eyebrow" }, "Credentials"),
-                h("h2", { className: "section-title" }, "Verified Badges & Certification Track")
+                h("h2", { className: "section-title" }, "Certifications & Specializations")
               ),
               h("div", { className: "section-meta" },
                 h("a", { href: PORTFOLIO.skillsProfileUrl, target: "_blank", rel: "noopener noreferrer" }, "Public Google Skills profile ↗")
@@ -3639,7 +3683,7 @@ resource "google_storage_bucket" "restricted_vault" {
                       cred.verified ? h("span", { className: "jade-dot" }) : null,
                       cred.status
                     ),
-                    h("span", { className: "cred-verify" }, "Verify ↗")
+                    h("span", { className: "cred-verify" }, cred.verified ? "Verify ↗" : "Track ↗")
                   )
                 )
               )
@@ -3661,7 +3705,7 @@ resource "google_storage_bucket" "restricted_vault" {
                 h("div", null,
                   h("h2", { className: "footer-heading" }, "Let's connect"),
                   h("p", { className: "footer-copy" },
-                    "Available for Cloud Security Engineer interviews, IaC security reviews, and open-source GCP lab collaborations."
+                    "Open to Cloud Security Engineer and DevSecOps roles, IaC security reviews, and Google Cloud architecture collaborations."
                   )
                 )
               ),
